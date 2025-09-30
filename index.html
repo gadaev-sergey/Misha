@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        background-image: linear-gradient(135deg, #abdcff, #0396ff);
+      }
+
+      .container {
+        position: relative;
+      }
+
+      .container button {
+        padding: 20px;
+        border-radius: 20px;
+        background-color: red;
+        color: yellow;
+      }
+
+      .screen {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+
+        font-size: 18px;
+        color: white;
+
+        transform: translate(-50%, -50%);
+      }
+
+      .progress-ring__circle {
+        stroke-width: 4;
+        stroke: #ffffff;
+        fill: none;
+        transform-origin: center;
+        transform: rotate(-90deg);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <button>Давай, Мишель, покрась меня</button>
+    </div>
+  </body>
+</html>
